@@ -15,6 +15,7 @@ Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 |`/cautoclose off`|-|Türen und Falltüren werden nicht mehr automatisch geschlossen|
 |`/credstone on`|-|Türen und Falltüren werden nicht mehr durch Redstonsignale geöffnet (z.B. Druckplatten)|
 |`/credstone off`|-|Türen und Falltüren können wieder durch Redstonsignale geöffnet werden (z.B. Druckplatten)|
+|`/cinfo`|-|Zeigt Informationen über die Sicherung|
 |`/skills`|-|Verwaltung und Anzeige von Level, Skills, Slots|
 |`/afk`|-|Ändert Euren AFK Status.<br />AFK Spieler können nicht geschubst werden|
 |`/tell <Spieler> <Nachricht>`|-|Private Chatnachricht an andere Spieler schicken|
