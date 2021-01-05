@@ -2,7 +2,7 @@ Hier findet ihr eine Übersicht der wichtigsten Befehle für Spieler.
 
 Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 
-|Befehl &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |Plugin|Voraussetzung|Beschreibung|
+|Befehl &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |Plugin|Voraussetzung|Beschreibung|
 |------|------|-------------|------------|
 |`/skills`|RCSkills|-|Verwaltung und Anzeige von Level, Skills, Slots|
 |`/tell <Spieler> <Nachricht>`|-|-|Private Chatnachricht an andere Spieler schicken|
