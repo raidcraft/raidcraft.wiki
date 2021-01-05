@@ -3,12 +3,12 @@ Hier findet ihr eine Übersicht der wichtigsten Befehle für Spieler.
 Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 
 |Befehl|Voraussetzung|Beschreibung|
-|------|-------------|------------|
+|-------|-------------|------------|
 |`/spawn`|-|Teleportiert euch auf der Hauptwelt an den Spawn|
 |`/home`|-|Teleportiert euch auf der Hauptwelt an das Bett auf das ihr als letztes rechtsgeklickt habt (man muss nicht im Bett gelegen haben um dort den Homepunkt zu setzen)|
 |`/cprivate`|-|Sichert Türen, Kisten, Öfen usw. vor fremden Zugriff|
-|`/cpassword <Passwort>`|-|Sichert ein Türe, Kiste, Ofen usw. mit einem Passwort|
-|`/cunlock <Passwort>`|-|Öffnet eine Türe, Kiste, Ofen usw. welche mit einem Passwort gesichert sind|
+|`/cpassword <Passwort>`|-|Sichert ein Tür, Kiste, Ofen usw. mit einem Passwort|
+|`/cunlock <Passwort>`|-|Öffnet eine Tür, Kiste, Ofen usw. welche mit einem Passwort gesichert sind|
 |`/cremove`|-|Entfernt eine Sicherung von Kisten, Öfen usw.|
 |`/cmodify <Spieler>`|Eine Sicherung muss vorhanden sein|Gibt Spielern zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
 |`/cmodify -<Spieler>`|Eine Sicherung muss vorhanden sein|Entfernt den Zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
