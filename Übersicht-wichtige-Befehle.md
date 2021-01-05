@@ -7,15 +7,15 @@ Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 |`/spawn`|-|Teleportiert euch auf der Hauptwelt an den Spawn|
 |`/cprivate`|-|Sichert Türen, Kisten, Öfen usw. vor fremden Zugriff|
 |`/cremove`|-|Entfernt eine Sicherung von Kisten, Öfen usw.|
-|`/cmodify <Spieler>`|-|Gibt Spielern zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
-|`/cmodify -<Spieler>`|-|Entfernt den Zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
-|`/chopper on`|-|Ermöglicht Hoppern in und aus gesicherten Kisten, Öfen usw. Items zu verschieben|
-|`/chopper off`|-|Verbietet Hoppern in und aus gesicherten Kisten, Öfen usw. Items zu verschieben|
-|`/cautoclose on`|-|Schließt Türen und Falltüren automatisch nach kurzer Zeit wenn diese vorher gesichert wurden|
-|`/cautoclose off`|-|Türen und Falltüren werden nicht mehr automatisch geschlossen|
-|`/credstone on`|-|Türen und Falltüren werden nicht mehr durch Redstonsignale geöffnet (z.B. Druckplatten)|
-|`/credstone off`|-|Türen und Falltüren können wieder durch Redstonsignale geöffnet werden (z.B. Druckplatten)|
-|`/cinfo`|-|Zeigt Informationen über die Sicherung|
+|`/cmodify <Spieler>`|Eine Sicherung muss vorhanden sein|Gibt Spielern zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
+|`/cmodify -<Spieler>`|Eine Sicherung muss vorhanden sein|Entfernt den Zugriff auf Kisten, Öfen usw. (mehrere Spieler mit Lehrstelle trennen)|
+|`/chopper on`|Eine Sicherung muss vorhanden sein|Ermöglicht Hoppern in und aus gesicherten Kisten, Öfen usw. Items zu verschieben|
+|`/chopper off`|Eine Sicherung muss vorhanden sein|Verbietet Hoppern in und aus gesicherten Kisten, Öfen usw. Items zu verschieben|
+|`/cautoclose on`|Eine Sicherung muss vorhanden sein|Schließt Türen und Falltüren automatisch nach kurzer Zeit wenn diese vorher gesichert wurden|
+|`/cautoclose off`|Eine Sicherung muss vorhanden sein|Türen und Falltüren werden nicht mehr automatisch geschlossen|
+|`/credstone on`|Eine Sicherung muss vorhanden sein|Türen und Falltüren werden nicht mehr durch Redstonsignale geöffnet (z.B. Druckplatten)|
+|`/credstone off`|Eine Sicherung muss vorhanden sein|Türen und Falltüren können wieder durch Redstonsignale geöffnet werden (z.B. Druckplatten)|
+|`/cinfo`|Eine Sicherung muss vorhanden sein|Zeigt Informationen über die Sicherung|
 |`/skills`|-|Verwaltung und Anzeige von Level, Skills, Slots|
 |`/afk`|-|Ändert Euren AFK Status.<br />AFK Spieler können nicht geschubst werden|
 |`/tell <Spieler> <Nachricht>`|-|Private Chatnachricht an andere Spieler schicken|
