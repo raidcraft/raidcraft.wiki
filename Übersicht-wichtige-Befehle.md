@@ -22,5 +22,6 @@ Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 |`/r <Nachricht>`|-|Auf private Nachricht antworten (ebenfalls privat)|
 |`/money`|-|Aktuelles Bank-Guthaben anzeigen|
 |`/money pay <Spieler> <Betrag> <Grund>`|-|Anderen Spielern Geld überweisen|
+|`/money flow`|-|Zeigt deinen Kontoauszug an (deine letzten Geldbewegungen)|
 |`/town spawn <Stadt>`|-|Teleportiert Euch **einmal am Tag** in eine Fremde Stadt|
 |`/town spawn`|Einwohner einer Stadt|Teleportiert Euch in Eure Stadt|
