@@ -8,7 +8,7 @@ Falls nach Eurer Meinung ein Befehl fehlt, könnt Ihr diesen gerne eintragen!
 |`/cprivate`|-|Sichert Kisten, Öfen usw. vor fremden Zugriff|
 |`/cremove`|-|Entfernt eine Sicherung von Kisten, Öfen usw.|
 |`/skills`|-|Verwaltung und Anzeige von Level, Skills, Slots|
-|`/afk`|-|Ändert Euren AFK Status damit fremde Spieler euch nicht Schubsen können usw.|
+|`/afk`|-|Ändert Euren AFK Status.<br />AFK Spieler können nicht geschubst werden|
 |`/tell <Spieler> <Nachricht>`|-|Private Chatnachricht an andere Spieler schicken|
 |`/r <Nachricht>`|-|Auf private Nachricht antworten (ebenfalls privat)|
 |`/money`|-|Aktuelles Bank-Guthaben anzeigen|
